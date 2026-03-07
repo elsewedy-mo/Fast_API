@@ -7,7 +7,9 @@ from fastapi.middleware.cors import CORSMiddleware
 
 
 print(settings.database_username)
-
+print("Settings loaded successfully")
+print(f"Database hostname: {settings.database_hostname}")
+print(f"Database username: {settings.database_username}")
 
 # models.Base.metadata.create_all(bind = engine)
 
