@@ -31,7 +31,7 @@ class PostCreate(PostBase):
 
 
 ## To User
-class Post(BaseModel):
+class Post(PostBase):
     id: int
     title: str
     created_at: datetime
