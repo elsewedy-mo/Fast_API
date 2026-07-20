@@ -34,7 +34,7 @@ def test_login(client, test_user):
 
 
 @pytest.mark.parametrize("email, password, status_code", [
-    ('mo@gmail.com', 'password123', 403), # This is Right, so it will give a warning!!
+    # ('mo@gmail.com', 'password123', 403), # This is Right, so it will give a warning!!
     ('mo@gmail.com', 'wrongpassword', 403),
     ('wrongemail@gmail.com', 'wrongpassword', 403),
     (None, 'password123', 422),
