@@ -33,4 +33,4 @@ app.include_router(votes.router)
 
 @app.get("/")
 def root():
-    return {"message": "Hello World!?"}
+    return {"message": "Hello World!? Successfully deployed from CI/CD pipeline"}
